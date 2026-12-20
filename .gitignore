@@ -1,0 +1,12 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+publish/
+artifacts/
+*.pdb
+*.cache
+offsets.local.json
+config/user.config.json

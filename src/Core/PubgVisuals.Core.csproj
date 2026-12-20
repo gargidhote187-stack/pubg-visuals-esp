@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>PubgVisuals.Core</AssemblyName>
+    <RootNamespace>PubgVisuals.Core</RootNamespace>
+  </PropertyGroup>
+</Project>

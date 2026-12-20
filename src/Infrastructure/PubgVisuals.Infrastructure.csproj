@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>PubgVisuals.Infrastructure</AssemblyName>
+    <RootNamespace>PubgVisuals.Infrastructure</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Core\PubgVisuals.Core.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect width="256" height="256" fill="#0A0E12"/>
+  <!-- scanline texture -->
+  <g fill="#E8F4FF" opacity="0.035">
+    <rect x="0" y="10" width="256" height="1"/>
+    <rect x="0" y="26" width="256" height="1"/>
+    <rect x="0" y="42" width="256" height="1"/>
+    <rect x="0" y="58" width="256" height="1"/>
+    <rect x="0" y="74" width="256" height="1"/>
+    <rect x="0" y="90" width="256" height="1"/>
+    <rect x="0" y="106" width="256" height="1"/>
+    <rect x="0" y="122" width="256" height="1"/>
+    <rect x="0" y="138" width="256" height="1"/>
+    <rect x="0" y="154" width="256" height="1"/>
+    <rect x="0" y="170" width="256" height="1"/>
+    <rect x="0" y="186" width="256" height="1"/>
+    <rect x="0" y="202" width="256" height="1"/>
+    <rect x="0" y="218" width="256" height="1"/>
+    <rect x="0" y="234" width="256" height="1"/>
+    <rect x="0" y="250" width="256" height="1"/>
+  </g>
+
+  <!-- off-center composition: reticle shifted toward lower-right -->
+  <g transform="translate(140 150)">
+    <!-- subtle phosphor halo -->
+    <circle r="86" fill="#39FF88" opacity="0.05"/>
+    <circle r="62" fill="#39FF88" opacity="0.06"/>
+
+    <!-- four bracket corners -->
+    <g stroke="#E8F4FF" stroke-width="5" fill="none" stroke-linecap="square">
+      <polyline points="-70,-70 -70,-44"/>
+      <polyline points="-70,-70 -44,-70"/>
+      <polyline points="70,-70 70,-44"/>
+      <polyline points="70,-70 44,-70"/>
+      <polyline points="70,70 70,44"/>
+      <polyline points="70,70 44,70"/>
+      <polyline points="-70,70 -70,44"/>
+      <polyline points="-70,70 -44,70"/>
+    </g>
+
+    <!-- inner bracket accents in phosphor -->
+    <g stroke="#39FF88" stroke-width="2" fill="none" stroke-linecap="square" opacity="0.9">
+      <polyline points="-58,-58 -58,-48"/>
+      <polyline points="-58,-58 -48,-58"/>
+      <polyline points="58,-58 58,-48"/>
+      <polyline points="58,-58 48,-58"/>
+      <polyline points="58,58 58,48"/>
+      <polyline points="58,58 48,58"/>
+      <polyline points="-58,58 -58,48"/>
+      <polyline points="-58,58 -48,58"/>
+    </g>
+
+    <!-- fractured crosshair: horizontal left arm -->
+    <polygon points="-70,0 -22,0 -22,-3 -70,-3" fill="#E8F4FF"/>
+    <polygon points="-70,0 -22,0 -22,3 -70,3" fill="#E8F4FF" opacity="0.35"/>
+    <!-- horizontal right arm, cracked open -->
+    <polygon points="34,0 70,0 70,3 34,3" fill="#E8F4FF"/>
+    <polygon points="34,0 70,0 70,-3 34,-3" fill="#E8F4FF" opacity="0.35"/>
+    <!-- zigzag fracture in the gap -->
+    <polyline points="-22,-6 -16,0 -12,-5 -6,2 -1,-4 4,1 9,-5 14,2 19,-4 24,0 30,-3 34,0"
+              fill="none" stroke="#FF4D2E" stroke-width="2.5" stroke-linejoin="miter"/>
+
+    <!-- vertical top arm, split -->
+    <polygon points="0,-70 -3,-70 -3,-30 0,-30" fill="#E8F4FF"/>
+    <polygon points="0,-70 3,-70 3,-30 0,-30" fill="#E8F4FF" opacity="0.35"/>
+    <!-- vertical bottom arm shifted with crack -->
+    <polygon points="0,30 -3,30 -3,70 0,70" fill="#E8F4FF"/>
+    <polygon points="0,30 3,30 3,70 0,70" fill="#E8F4FF" opacity="0.35"/>
+    <!-- crack through vertical gap -->
+    <polyline points="-6,-30 0,-24 -5,-19 1,-13 -4,-8 2,-2 -3,4 1,10 -2,16 2,23 0,30"
+              fill="none" stroke="#FF4D2E" stroke-width="2.5" stroke-linejoin="miter"/>
+
+    <!-- center reticle node, displaced -->
+    <polygon points="-8,8 -2,-2 6,4 2,12" fill="#39FF88"/>
+    <polygon points="-6,6 -3,-1 3,3 1,9" fill="#0A0E12"/>
+    <!-- hot core -->
+    <polygon points="-2,3 1,1 3,4 0,6" fill="#FF4D2E"/>
+
+    <!-- stray fracture shard -->
+    <polygon points="46,-12 58,-20 52,-4" fill="#FF4D2E" opacity="0.9"/>
+    <polygon points="46,-12 58,-20 52,-4" fill="none" stroke="#E8F4FF" stroke-width="1"/>
+    <polygon points="-52,18 -42,26 -50,34" fill="#39FF88" opacity="0.85"/>
+
+    <!-- tick marks on brackets for HUD feel -->
+    <g stroke="#39FF88" stroke-width="1.5" opacity="0.8">
+      <line x1="-70" y1="-30" x2="-62" y2="-30"/>
+      <line x1="-70" y1="30" x2="-62" y2="30"/>
+      <line x1="70" y1="-30" x2="62" y2="-30"/>
+      <line x1="70" y1="30" x2="62" y2="30"/>
+      <line x1="-30" y1="-70" x2="-30" y2="-62"/>
+      <line x1="30" y1="-70" x2="30" y2="-62"/>
+      <line x1="-30" y1="70" x2="-30" y2="62"/>
+      <line x1="30" y1="70" x2="30" y2="62"/>
+    </g>
+  </g>
+
+  <!-- corner HUD ticks top-left, off-balance -->
+  <g stroke="#39FF88" stroke-width="1.5" opacity="0.7">
+    <line x1="18" y1="18" x2="18" y2="34"/>
+    <line x1="18" y1="18" x2="34" y2="18"/>
+  </g>
+  <!-- diagonal alert slash -->
+  <polyline points="28,232 44,216 60,232" fill="none" stroke="#FF4D2E" stroke-width="2" opacity="0.9"/>
+
+  <!-- wordmark small, bottom-left -->
+  <text x="14" y="248" font-family="monospace" font-size="9" letter-spacing="1.5" fill="#E8F4FF" opacity="0.75">PUBG-VISUALS-ESP</text>
+</svg>

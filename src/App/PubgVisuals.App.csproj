@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>pubg-visuals-esp</AssemblyName>
+    <RootNamespace>PubgVisuals.App</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Core\PubgVisuals.Core.csproj" />
+    <ProjectReference Include="..\Infrastructure\PubgVisuals.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>
